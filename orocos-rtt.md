@@ -1,4 +1,5 @@
 OROCOS 2.9 + rtt_ros_integration 2.9 (from source)
+catkin_build전에 
 
-sudo apt-get install ruby-dev
+sudo apt-get install ruby-dev   
 추가 설치 해줘야함
