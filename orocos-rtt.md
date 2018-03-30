@@ -1,0 +1,4 @@
+OROCOS 2.9 + rtt_ros_integration 2.9 (from source)
+
+sudo apt-get install ruby-dev
+추가 설치 해줘야함
