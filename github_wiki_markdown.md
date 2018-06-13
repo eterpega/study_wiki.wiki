@@ -1,3 +1,10 @@
+## TOC
+- example   
+  - [text](#pagename)   
+
+- expression   
+  - ``` [text](#pagename)  ``` 
+
 
 ## Italic text
 
@@ -54,3 +61,50 @@
   - ``` (tap)  - 1.1 ```
   - ``` (tap)(tap)    - 1.1.1 ```
 
+
+
+## Box
+- example   
+
+  - `box`   
+   
+- expression   
+   
+  - ``` 'box' ```   
+
+- example   
+
+  - ```box```   
+   
+- expression  
+ 
+  - ``` '''box''' ```
+
+
+## Table
+- example    
+     
+| overview | date |
+|  d d     |  ee  |      
+     
+- expression    
+  - | overview | date |
+    |  d d     |  ee  |   
+
+
+## expressions
+image 
+``` ![imgae](~.jpg) ```
+
+code
+'''{.python}
+def a,b
+'''
+
+'''{.java}
+java
+'''
+
+'''{.cpp}
+cpp
+'''
